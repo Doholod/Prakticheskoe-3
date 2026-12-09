@@ -1,0 +1,45 @@
+.panel-top {
+    width: 90%;
+    margin: 10px auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: repeat(3, 100px);
+    grid-template-areas:
+        "left  right"
+        "left  right"
+        "center center";
+}
+
+/* Три группы карточек */
+.panel-top .cards {
+    display: flex;
+}
+
+.panel-top .cards-left {
+    grid-area: left;
+    flex-direction: column; 
+}
+
+.panel-top .cards-right {
+    grid-area: right; 
+}
+
+.panel-top .cards-center {
+    grid-area: center; 
+}
+
+.panel-top .card {
+    flex: 1;
+    overflow: hidden;
+}
+
+.panel-top .card a {
+    width: 100%;
+    height: 100%;
+}
+
+.panel-top .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}

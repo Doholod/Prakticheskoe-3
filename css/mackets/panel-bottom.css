@@ -1,0 +1,147 @@
+.panel-bottom {
+    width: 90%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 180px 1fr 180px;
+    gap: 20px;
+}
+
+/* --- Колонки --- */
+.col-small {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.col-wide {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.row-small {
+    display: flex;
+    justify-content: space-around;
+    padding: 0 20px;
+}
+
+
+.row-cards {
+    display: flex;
+    flex: 1;
+    gap: 14px;
+}
+
+.card-s {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 160px;
+}
+
+.card-s img {
+    display: block;
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border: 2px solid #1b7f93;
+}
+
+.card-s h4 {
+    margin: 4px 0 0;
+    font-size: 16px;
+}
+
+.card-s p {
+    margin: 0;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.card-s p a {
+    color: #8a6a00;
+}
+
+.card-w {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 25px 30px;
+    min-height: 440px;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid;
+    border-radius: 40px;
+}
+
+.card-w.gray {
+    border-color: #b0bec5;
+}
+
+.card-w.peach {
+    border-color: #f8bbd0;
+}
+
+.card-w h3 {
+    margin: 0;
+    text-align: center;
+}
+
+.card-w p {
+    margin: 0;
+    font-size: 18px;
+}
+
+.card-w img {
+    display: block;
+    width: 80%;
+    height: 170px;
+    align-self: center;
+    object-fit: cover;
+    border-radius: 60px;
+}
+
+.more {
+    display: inline-block;
+    padding: 2px 8px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    background: #1e90ff;
+    border: 2px solid #0d2a5c;
+    border-radius: 5px;
+}
+
+.card-w .more {
+    margin-top: auto;
+}
+
+.card-w.gray .more {
+    align-self: flex-end;
+}
+
+.card-w.peach .more {
+    align-self: flex-start;
+}
+
+@media (max-width: 1000px) {
+    .panel-bottom {
+        grid-template-columns: 1fr;
+    }
+
+    .col-small,
+    .row-small {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 20px;
+    }
+
+    .row-cards {
+        flex-direction: column;
+    }
+}
